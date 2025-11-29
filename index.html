@@ -1,0 +1,23 @@
+
+  <!DOCTYPE html>
+  <html lang="en">
+    <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <title>My Task Manager</title>
+    </head>
+
+    <body>
+      <script>
+        // Shim for React Refresh runtime used by @vitejs/plugin-react-swc
+        // Prevents runtime error when window.$RefreshReg$ is not yet defined
+        if (typeof window !== 'undefined') {
+          if (!window.$RefreshReg$) window.$RefreshReg$ = function() {};
+          if (!window.$RefreshSig$) window.$RefreshSig$ = function() { return function(type) { return type; }; };
+        }
+      </script>
+      <div id="root"></div>
+      <script type="module" src="/src/main.tsx"></script>
+    </body>
+  </html>
+  
